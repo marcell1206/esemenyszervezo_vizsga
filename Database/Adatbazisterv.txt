@@ -1,0 +1,74 @@
+--users
+id
+nev
+
+--user_socials
+userID
+facebook
+instagram
+tiktok
+
+--user_settings
+userID
+kovetesek
+username
+szul datum
+email
+telefonszam
+profilleiras
+pwd visszaállitási adat(macska, jani stb.)
+
+--password
+userID
+jelszo
+
+--user_interests
+categoriesID
+userID
+koncert (boolean valtozoba taroljuk hogy edveli vagy sem a megadott esemenyeket)
+kulturalis esemeny (pl szinhaz, muzeumlatogatas stb)
+mozi
+allatkert
+kiallitas
+
+--categories
+ID
+koncert (boolean valtozoba taroljuk hogy edveli vagy sem a megadott esemenyeket)
+kulturalis esemeny (pl szinhaz, muzeumlatogatas stb)
+mozi
+allatkert
+kiallitas
+
+--organizers
+ID
+nev
+
+--organizer_follows
+userID
+organizerID
+
+
+--events
+event_name
+dátum
+leirás
+helyszín
+organizerID
+eventCategoriesID
+
+--event_categories
+ID
+CategoriesID
+
+--admins
+ID
+userID
+username
+
+
+--pwd_reset
+userID
+
+--admin_logs
+adminID
+logs
