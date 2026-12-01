@@ -7,4 +7,4 @@ A projekt készítői:
  - Bukovszky Marcell
  - Németh Benjámin
 
-Utolsó frissítés: 2026. 11. 24. 13:51
+Utolsó frissítés: 2026. 12. 01. 14:14
