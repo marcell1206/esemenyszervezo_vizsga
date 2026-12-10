@@ -3,8 +3,8 @@
 A 2026-27-es tanév vizsgaremek projektje.
 
 A projekt készítői:
- - Börzsönyi Gergő
- - Bukovszky Marcell
- - Németh Benjámin
+ - Börzsönyi Gergő: Asztali alkalmazás
+ - Bukovszky Marcell: Frontend
+ - Németh Benjámin: Backend
 
-Utolsó frissítés: 2026. 12. 01. 14:14
+Utolsó frissítés: 2026. 12. 10. 14:50
